@@ -157,6 +157,32 @@ You can access the photographs using the map below:
 
 </details>
 
+### 🇨🇱 Chile
+
+<details>
+<summary><strong>Pakeliah</strong></summary>
+
+**Location:** Tierra del Fuego, Chile  
+**Coordinates:** -54.204927, -68.714245  
+
+🗺 [View on map](https://maps.google.com/?q=-54.204927,-68.714245)
+
+<img src="images/sites/pakeliah.jpeg">
+
+</details>
+
+<details>
+<summary><strong>La Paciencia</strong></summary>
+
+**Location:** Tierra del Fuego, Chile  
+**Coordinates:** -54.365298, -68.787300  
+
+🗺 [View on map](https://maps.google.com/?q=-54.365298,-68.787300)
+
+<img src="images/sites/lapaciencia.jpg" alt="La Paciencia peatland">
+
+</details>
+
 
 ### 🇬🇧 United Kingdom
 
