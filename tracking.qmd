@@ -167,7 +167,7 @@ You can access the photographs using the map below:
 
 🗺 [View on map](https://maps.google.com/?q=-54.204927,-68.714245)
 
-<img src="images/sites/pakeliah.jpeg">
+<img src="images/sites/lapaciencia.jpg" alt="La Paciencia peatland">
 
 </details>
 
@@ -179,7 +179,7 @@ You can access the photographs using the map below:
 
 🗺 [View on map](https://maps.google.com/?q=-54.365298,-68.787300)
 
-<img src="images/sites/lapaciencia.jpg" alt="La Paciencia peatland">
+<img src="images/sites/pakeliah.jpeg">
 
 </details>
 
