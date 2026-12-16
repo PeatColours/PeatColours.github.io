@@ -467,10 +467,10 @@ document.addEventListener("DOMContentLoaded", function () {
 </details>
 
 <details>
-<summary><strong>Pointe-aux-Outardes</strong></summary>
+<summary><strong>Parc Nature de Pointe-aux-Outardes</strong></summary>
 
 **Emplacement** : Québec, Canada<br>
-**Type de milieux humide** : marais<br>
+**Type de milieux humide** : marais salé<br>
 **Coordonnées** : 49.047569, -68.458739<br>
 <strong>Partenaires du projet de recherche</strong> : Parc Nature de Pointe-aux-Outardes
 
